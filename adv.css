@@ -1675,5 +1675,6 @@ p,.lead,.ds,.sl-promise__intro,.sl-prom2__lead{text-wrap:pretty}
 .sl-study__metric span{font-size:13px;color:#5B6382}
 .sl-study__item{overflow:hidden}
 
-.sl-study__year{font-size:24px !important;letter-spacing:-.02em !important;margin-bottom:8px !important}
-.sl-study__year--mechanism{font-size:16px !important;letter-spacing:0 !important;text-transform:uppercase}
+.sl-study__year{font-size:24px !important;letter-spacing:-.02em !important;margin-bottom:8px !important;min-height:2.4em;line-height:1.2 !important}
+.sl-study__year--mechanism{font-size:24px !important;letter-spacing:-.02em !important;text-transform:none}
+.sl-study__item h3{line-height:1.3 !important}
