@@ -615,6 +615,7 @@ h1 em,.h2 em{font-style:normal;color:var(--btn)}
   }
 
   .sl-promise__caption strong {
+    color: #FFFFFF;
     font: 800 18px/1.5 "Unbounded", sans-serif;
     letter-spacing: -0.035em;
   }
