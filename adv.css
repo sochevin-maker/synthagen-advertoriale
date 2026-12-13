@@ -1674,3 +1674,6 @@ p,.lead,.ds,.sl-promise__intro,.sl-prom2__lead{text-wrap:pretty}
 .sl-study__metric strong{font-size:15px !important;letter-spacing:-.01em}
 .sl-study__metric span{font-size:13px;color:#5B6382}
 .sl-study__item{overflow:hidden}
+
+.sl-study__year{font-size:24px !important;letter-spacing:-.02em !important;margin-bottom:8px !important}
+.sl-study__year--mechanism{font-size:16px !important;letter-spacing:0 !important;text-transform:uppercase}
