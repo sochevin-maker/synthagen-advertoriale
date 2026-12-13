@@ -1660,9 +1660,6 @@ h1 em,.h2 em{font-style:normal;color:var(--btn)}
 /* --- poprawki QA --- */
 h1,h2,.h2,.sl-reasons__title,.sl-prom2__heading,.sl-study__heading,.sl-spec__title{text-wrap:balance}
 .sl-reasons__arrow{display:none}
-.sl-reasons__item h3,.sl-prom2__card h3{min-height:2.6em}
-.sl-prom2__card--accent{background:#F2F4FA}
-.sl-prom2__card{min-height:100%}
 .sl-study__metric strong{font-size:26px;line-height:1.1;word-break:normal}
 .sl-study__year--mechanism{font-family:"SUSE Mono",monospace;font-size:15px;letter-spacing:.04em}
 
@@ -1679,9 +1676,6 @@ p,.lead,.ds,.sl-promise__intro,.sl-prom2__lead{text-wrap:pretty}
 .sl-study__year--mechanism{font-size:24px !important;letter-spacing:-.02em !important;text-transform:none}
 .sl-study__item h3{line-height:1.3 !important}
 
-.sl-prom2__caption{background:linear-gradient(to top, rgba(6,10,24,.88), rgba(6,10,24,.15)) !important;color:#fff !important}
-.sl-prom2__caption span{color:rgba(255,255,255,.75) !important}
-.sl-prom2__caption strong{color:#fff !important}
 
 .sl-spec img{mix-blend-mode:normal}
 
@@ -1691,3 +1685,40 @@ p,.lead,.ds,.sl-promise__intro,.sl-prom2__lead{text-wrap:pretty}
 
 .sl-spec__visual{aspect-ratio:1/1 !important;height:auto !important;width:100% !important;max-width:100% !important;min-width:0 !important;overflow:hidden !important}
 .sl-spec__visual img{width:100% !important;height:100% !important;object-fit:contain !important;max-width:100% !important}
+
+/* --- QA3 --- */
+@media(max-width:640px){
+  .tbl{overflow:visible;border:0}
+  .tbl table{min-width:0;display:block}
+  .tbl thead{display:none}
+  .tbl tbody,.tbl tr{display:block}
+  .tbl tr{border:1px solid var(--line);border-radius:16px;margin:0 0 12px;overflow:hidden;background:#fff}
+  .tbl td{display:block;border:0;padding:12px 14px}
+  .tbl td:first-child{font-weight:700;color:var(--ink);background:var(--bg2)}
+  .tbl td:first-child::before{content:"MIT";display:block;font:600 9.5px/1 var(--fm);letter-spacing:.12em;color:var(--muted);margin-bottom:6px}
+  .tbl td:nth-child(2)::before{content:"FAKT";display:block;font:600 9.5px/1 var(--fm);letter-spacing:.12em;color:var(--btn);margin-bottom:6px}
+}
+img.pack{border-radius:24px;background:#fff}
+.opts{gap:26px}
+.opt .pr b{flex:0 0 100%}
+
+/* --- QA4 --- */
+.sl-prom2__caption,.sl-prom2__caption strong{color:#fff !important}
+.sl-prom2__caption span{color:#C9D1FF !important}
+.sl-prom2__card h3{overflow-wrap:break-word;line-height:1.3}
+h2.h2{line-height:1.14}
+.lead{text-wrap:pretty}
+
+/* --- hero tags layouts --- */
+.hero-frame.tl-left .t1{left:12px;top:9%}
+.hero-frame.tl-left .t2{left:12px;right:auto;top:38%}
+.hero-frame.tl-left .t3{left:12px;bottom:9%}
+.hero-frame.tl-below{display:flex;flex-wrap:wrap;gap:8px}
+.hero-frame.tl-below img{flex:0 0 100%}
+.hero-frame.tl-below .tag{position:static;flex:1 1 auto}
+
+/* --- QA5: siatka nie moze byc szersza niz ekran --- */
+.hero .in>*,#produkt .in>*,.hero-copy,.hero-art{min-width:0;max-width:100%}
+h1,h2,h3{overflow-wrap:anywhere}
+.opt{align-items:start}
+.opt .pr{min-height:2.6em}
