@@ -1688,3 +1688,6 @@ p,.lead,.ds,.sl-promise__intro,.sl-prom2__lead{text-wrap:pretty}
 
 .sl-spec img{object-fit:contain !important;max-width:100%}
 .sl-spec figure,.sl-spec .spec__img{background:linear-gradient(180deg,#F7F9FF,#EEF2FB)}
+
+.sl-spec__visual{aspect-ratio:1/1 !important;height:auto !important}
+.sl-spec__visual img{width:100% !important;height:100% !important;object-fit:contain !important}
