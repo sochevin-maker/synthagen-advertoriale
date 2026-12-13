@@ -1685,3 +1685,6 @@ p,.lead,.ds,.sl-promise__intro,.sl-prom2__lead{text-wrap:pretty}
 
 .sl-spec img{mix-blend-mode:normal}
 
+
+.sl-spec img{object-fit:contain !important;max-width:100%}
+.sl-spec figure,.sl-spec .spec__img{background:linear-gradient(180deg,#F7F9FF,#EEF2FB)}
