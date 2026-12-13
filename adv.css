@@ -1683,5 +1683,5 @@ p,.lead,.ds,.sl-promise__intro,.sl-prom2__lead{text-wrap:pretty}
 .sl-prom2__caption span{color:rgba(255,255,255,.75) !important}
 .sl-prom2__caption strong{color:#fff !important}
 
-.sl-spec figure img,.sl-spec .spec__img img,.sl-spec img[src*=se-cap],.sl-spec img[src*=sm-cap]{mix-blend-mode:screen}
-.sl-spec .spec__img,.sl-spec figure{background:#0B1020}
+.sl-spec img{mix-blend-mode:normal}
+
