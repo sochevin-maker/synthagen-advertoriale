@@ -1750,3 +1750,11 @@ h1{text-wrap:balance}
 
 /* jednostki µg: uppercase CSS zamienia µ na Μ */
 .nu{text-transform:none !important}
+
+/* --- mity: tekst, szeroka grafika, tabela pod spodem --- */
+.mg-intro{display:block;margin:0 0 4px}
+.mg-intro .mg-intro__txt{max-width:760px}
+.mg-intro .mg-intro__txt p{margin:0 0 14px}
+.mg-intro .mg-fig{float:none;width:100%;max-width:760px;margin:20px 0 26px}
+.mg-intro .mg-fig img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;max-height:380px;border-radius:20px}
+@media (max-width:760px){.mg-intro .mg-fig{margin:16px 0 20px}}
