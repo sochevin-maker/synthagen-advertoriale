@@ -1735,3 +1735,9 @@ h1,h2,h3{overflow-wrap:anywhere}
 .mg-block{float:none !important;width:min(100%,360px);max-width:none;margin:28px auto}
 .mg-fig.mg-wide{float:none !important;width:100%;max-width:680px;margin:28px 0}
 .tbl{clear:both}
+
+/* --- mgła: jednolite grafiki w tekście (ten sam wymiar, ten sam start sekcji) --- */
+.mg-sec{display:flow-root}
+.mg-sec .mg-fig{float:right;width:42%;max-width:280px;margin:4px 0 20px 24px}
+.mg-sec .mg-fig img{aspect-ratio:4/5;object-fit:cover;max-height:none;height:auto}
+@media (max-width:600px){.mg-sec .mg-fig{float:none;width:100%;max-width:none;margin:0 0 20px}.mg-sec .mg-fig img{max-height:none}}
