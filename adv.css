@@ -1723,6 +1723,12 @@ h1,h2,h3{overflow-wrap:anywhere}
 .opt{align-items:start}
 .opt .pr{min-height:2.6em}
 
-/* --- grafiki wygenerowane (standard: ok. 2/3 grafik) --- */
-.mg-fig{margin:28px 0;}
-.mg-fig img{display:block;width:100%;height:auto;border-radius:20px;}
+/* --- grafiki wygenerowane: wtopione w tekst (propozycja ChatGPT, poprawiona) --- */
+.mg-fig{float:right;width:42%;max-width:280px;margin:6px 0 20px 24px;padding:0;overflow:hidden;border-radius:20px;box-sizing:border-box;background:#F4F7FF;box-shadow:0 6px 24px rgba(10,15,31,.08)}
+.mg-fig.mg-l{float:left;margin:6px 24px 20px 0}
+.mg-fig img{display:block;width:100%;height:auto;max-height:340px;object-fit:cover;object-position:center;border-radius:20px}
+.mg-fig ~ h2,.mg-fig ~ h3{clear:both}
+@media (max-width:600px){
+  .mg-fig,.mg-fig.mg-l{float:none;width:100%;max-width:100%;margin:20px 0}
+  .mg-fig img{max-height:260px}
+}
