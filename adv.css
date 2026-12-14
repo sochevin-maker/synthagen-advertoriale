@@ -1732,5 +1732,6 @@ h1,h2,h3{overflow-wrap:anywhere}
   .mg-fig,.mg-fig.mg-l{float:none;width:100%;max-width:100%;margin:20px 0}
   .mg-fig img{max-height:260px}
 }
-.mg-block{float:none !important;width:min(100%,480px);margin:28px auto}
+.mg-block{float:none !important;width:min(100%,360px);max-width:none;margin:28px auto}
+.mg-fig.mg-wide{float:none !important;width:100%;max-width:680px;margin:28px 0}
 .tbl{clear:both}
