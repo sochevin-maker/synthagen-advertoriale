@@ -1722,3 +1722,7 @@ h2.h2{line-height:1.14}
 h1,h2,h3{overflow-wrap:anywhere}
 .opt{align-items:start}
 .opt .pr{min-height:2.6em}
+
+/* --- grafiki wygenerowane (standard: ok. 2/3 grafik) --- */
+.mg-fig{margin:28px 0;}
+.mg-fig img{display:block;width:100%;height:auto;border-radius:20px;}
